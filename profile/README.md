@@ -6,7 +6,7 @@ Formerly Eternal Reverse. Products shipped before the rebrand keep their Eternal
 
 ## Products
 
-- **EternalMonitor**: iPad as a low-latency Windows display (Rust + Swift)
+- **[EternalMonitor](https://eternalmonitor.dev)**: your iPad or iPhone as a second screen for Windows and Mac. Free forever, open source (Rust + Swift)
 - **EternalRichPresence**: Discord Rich Presence for Apple Music & Spotify
 - **Exerly Fitness**: Cross-platform fitness companion (SwiftUI + React)
 - **Signature Cuts 413**: Barbershop booking site (static Next.js)
